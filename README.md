@@ -42,3 +42,4 @@ bash scripts/privacy-check.sh
 ```
 
 The check is conservative and cannot prove perfection, but it catches common leaks such as emails, phone numbers, API key patterns, local filesystem paths, and Obsidian workspace state.
+

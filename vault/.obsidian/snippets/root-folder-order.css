@@ -1,0 +1,32 @@
+/* Keep the main vault folders in the recommended order. */
+.nav-folder.mod-root > .nav-folder-children,
+.nav-files-container > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.nav-folder.mod-root > .nav-folder-children > .nav-folder:has(> .nav-folder-title[data-path="To do"]),
+.nav-files-container .nav-folder:has(> .nav-folder-title[data-path="To do"]) {
+  order: -50;
+}
+
+.nav-folder.mod-root > .nav-folder-children > .nav-folder:has(> .nav-folder-title[data-path="Notes"]),
+.nav-files-container .nav-folder:has(> .nav-folder-title[data-path="Notes"]) {
+  order: -49;
+}
+
+.nav-folder.mod-root > .nav-folder-children > .nav-folder:has(> .nav-folder-title[data-path="Wiki"]),
+.nav-files-container .nav-folder:has(> .nav-folder-title[data-path="Wiki"]) {
+  order: -48;
+}
+
+.nav-folder.mod-root > .nav-folder-children > .nav-folder:has(> .nav-folder-title[data-path="Raw"]),
+.nav-files-container .nav-folder:has(> .nav-folder-title[data-path="Raw"]) {
+  order: -47;
+}
+
+.nav-folder.mod-root > .nav-folder-children > .nav-folder:has(> .nav-folder-title[data-path="Output"]),
+.nav-files-container .nav-folder:has(> .nav-folder-title[data-path="Output"]) {
+  order: -46;
+}
+

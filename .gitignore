@@ -1,0 +1,20 @@
+.DS_Store
+.trash/
+
+# Obsidian local UI/session state
+vault/.obsidian/workspace.json
+vault/.obsidian/workspace-mobile.json
+vault/.obsidian/cache/
+
+# Local agent/tool state
+.agent-tools/
+.claude/
+.codex-temp/
+
+# Environment and credential files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+
